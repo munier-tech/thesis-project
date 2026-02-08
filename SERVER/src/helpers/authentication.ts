@@ -7,7 +7,7 @@ export const generateToken = ( userId : number )  => {
         throw new Error("Access token secret is not defined in environment variables")
     }
 
-    const accesstoken = jwt.sign({ userId} , accessTokenSecret , { expiresIn : "15d" })
+    const accesstoken = jwt.sign({ userId } , accessTokenSecret , { expiresIn : "15d" })
     return { accesstoken }
 }
 
