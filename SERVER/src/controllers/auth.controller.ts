@@ -60,7 +60,7 @@ export const signUp = async (req : Request ,  res : Response ) => {
 
         const { password , ...safeUser } = createUser
 
-        return res.status(201).json({ message : "user has been successfully created" , user : safeUser })
+        return res.status(201).json({ message : "user has been successfully createdd" , user : safeUser })
         
       
    } catch (error) {
